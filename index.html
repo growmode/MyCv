@@ -1,0 +1,667 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Ahmed Sakr | Senior Accountant | ERP Systems Specialist | Java & Python Learner</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Senior Accountant with 10+ years of experience in accounting, ERP systems, VAT, financial reporting, and AI-assisted financial software design." />
+  <meta name="keywords" content="Ahmed Sakr, Senior Accountant, ERP, Financial Reporting, VAT, IFRS, Java, Python, SQL, Linux, Business Analyst, AI Accounting System" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📊</text></svg>">
+</head>
+<body class="dark" dir="ltr">
+
+<header>
+  <div class="container nav">
+    <div class="logo-area">
+      <a href="#top" class="logo-link">
+        <span class="logo-icon">AS</span>
+        <h1 class="logo" data-en="Ahmed Sakr" data-ar="أحمد صقر">Ahmed Sakr</h1>
+      </a>
+    </div>
+
+    <button id="menuToggle" aria-label="Toggle Menu">
+      <span class="bar"></span>
+      <span class="bar"></span>
+      <span class="bar"></span>
+    </button>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#about" data-en="About" data-ar="نبذة عني">About</a>
+      <a href="#skills" data-en="Skills" data-ar="المهارات">Skills</a>
+      <a href="#journey" data-en="Journey" data-ar="مسيرتي المهنية">Journey</a>
+      <a href="#projects" data-en="Projects" data-ar="المشاريع">Projects</a>
+      <a href="#experience" data-en="Experience" data-ar="الخبرات">Experience</a>
+      <a href="#services" data-en="Expertise" data-ar="الخبرات المهنية">Expertise</a>
+      <a href="#contact" data-en="Contact" data-ar="تواصل معي">Contact</a>
+
+      <div class="nav-actions">
+        <div class="cv-dropdown" id="cvDropdown">
+          <button class="btn small dropdown-toggle" id="cvDropdownBtn" data-en="Download CV ▾" data-ar="تحميل السيرة ▾">Download CV ▾</button>
+          <div class="cv-dropdown-menu" id="cvDropdownMenu">
+            <a href="assets/ahmed_sakr_cv_en.pdf" download data-en="English CV (PDF)" data-ar="السيرة الذاتية (EN)">English CV (PDF)</a>
+            <a href="assets/ahmed_sakr_cv_ar.pdf" download data-en="Arabic CV (PDF)" data-ar="السيرة الذاتية (AR)">Arabic CV (PDF)</a>
+          </div>
+        </div>
+        <button id="langToggle" class="btn-toggle" aria-label="Switch Language">AR</button>
+        <button id="themeToggle" class="btn-toggle" aria-label="Switch Theme">🌙</button>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="hero-bg-glow"></div>
+  <div class="container hero-content">
+    <div class="hero-text">
+      <div class="badge-hybrid">
+        <span class="badge-item finance" data-en="10+ Yrs Experience" data-ar="١٠+ سنوات خبرة">10+ Yrs Experience</span>
+        <span class="badge-separator"></span>
+        <span class="badge-item tech" data-en="Financial Systems &amp; Dev" data-ar="الأنظمة المالية والتطوير">Financial Systems &amp; Dev</span>
+      </div>
+      <h2 class="hero-title" data-en="Ahmed Sakr" data-ar="أحمد صقر">Ahmed Sakr</h2>
+      <h3 class="hero-subtitle" 
+        data-en="Senior Accountant | ERP Systems Specialist | Java &amp; Python Learner"
+        data-ar="محاسب أول | أخصائي أنظمة ERP | متعلم جافا وبايثون">
+        Senior Accountant | ERP Systems Specialist | Java &amp; Python Learner
+      </h3>
+      <p class="hero-desc"
+        data-en="Senior Accountant with 10+ years of professional experience in accounting, ERP systems, VAT compliance, financial reporting, and internal controls. Currently expanding my expertise in Java, Python, SQL, and Linux while designing AI-assisted business and financial software solutions."
+        data-ar="محاسب أول بخبرة مهنية تزيد عن 10 سنوات في المحاسبة وأنظمة الـ ERP، والامتثال لضريبة القيمة المضافة، والتقارير المالية، والرقابة الداخلية. أقوم حالياً بتوسيع خبرتي في لغات Java و Python و SQL ونظام تشغيل Linux أثناء تصميم حلول برمجية مالية وتجارية مدعومة بالذكاء الاصطناعي.">
+        Senior Accountant with 10+ years of professional experience in accounting, ERP systems, VAT compliance, financial reporting, and internal controls. Currently expanding my expertise in Java, Python, SQL, and Linux while designing AI-assisted business and financial software solutions.
+      </p>
+
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section reveal">
+  <div class="container grid">
+    <div class="about-info">
+      <h2 class="section-title" data-en="About Me" data-ar="نبذة عني">About Me</h2>
+      <div class="about-text-content">
+        <p data-en="I am a Senior Accountant with over 10 years of professional experience in accounting, ERP systems, financial reporting, VAT compliance, and internal controls." data-ar="أنا محاسب أول بخبرة مهنية تزيد عن 10 سنوات في المحاسبة وأنظمة الـ ERP، وإعداد التقارير المالية، والامتثال لضريبة القيمة المضافة، والرقابة الداخلية.">I am a Senior Accountant with over 10 years of professional experience in accounting, ERP systems, financial reporting, VAT compliance, and internal controls.</p>
+        <p data-en="Throughout my career, I have focused on improving business processes, optimizing financial operations, and implementing ERP solutions." data-ar="طوال مسيرتي المهنية، ركزت على تحسين العمليات التجارية، وتحسين العمليات المالية، وتطبيق حلول أنظمة الـ ERP.">Throughout my career, I have focused on improving business processes, optimizing financial operations, and implementing ERP solutions.</p>
+        <p data-en="Currently, I am expanding my expertise into software development by learning Java, Python, SQL, and Linux while designing AI-assisted financial and business applications." data-ar="حالياً، أقوم بتوسيع نطاق خبرتي لتشمل تطوير البرمجيات من خلال تعلم لغات Java و Python و SQL ونظام تشغيل Linux، بالتزامن مع تصميم تطبيقات مالية وتجارية مدعومة بالذكاء الاصطناعي.">Currently, I am expanding my expertise into software development by learning Java, Python, SQL, and Linux while designing AI-assisted financial and business applications.</p>
+        <p data-en="My goal is to bridge accounting expertise with modern software technologies to build intelligent business solutions." data-ar="هدفي هو سد الفجوة بين الخبرة المحاسبية والتقنيات البرمجية الحديثة لبناء حلول أعمال ذكية.">My goal is to bridge accounting expertise with modern software technologies to build intelligent business solutions.</p>
+      </div>
+      <div class="stats-grid">
+        <div class="stat-card">
+          <span class="stat-num">10+</span>
+          <span class="stat-label" data-en="Years Experience" data-ar="سنوات الخبرة">Years Experience</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-num">2+</span>
+          <span class="stat-label" data-en="ERP Platforms" data-ar="أنظمة ERP منفذة">ERP Platforms</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-num">100%</span>
+          <span class="stat-label" data-en="Compliance Record" data-ar="سجل امتثال ضريبي">Compliance Record</span>
+        </div>
+      </div>
+    </div>
+    
+    <div class="about-visual">
+      <div class="visual-card">
+        <div class="card-bg-blur"></div>
+        <img src="assets/ahmed_sakr_profile.jpg" alt="Ahmed Sakr" class="profile-image" />
+        <div class="visual-label" data-en="Ahmed Sakr | Senior Accountant" data-ar="أحمد صقر | محاسب أول">Ahmed Sakr | Senior Accountant</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="section alt reveal">
+  <div class="container">
+    <h2 class="section-title centered" data-en="Core Expertise" data-ar="الخبرات والمهارات">Core Expertise</h2>
+    <div class="skills-grid">
+      
+      <!-- Accounting -->
+      <div class="skill-group glass-card">
+        <div class="sg-icon"><i class="fa-solid fa-calculator"></i></div>
+        <h3 class="sg-title" data-en="Accounting" data-ar="المحاسبة">Accounting</h3>
+        <ul class="sg-list">
+          <li data-en="Financial Accounting" data-ar="المحاسبة المالية">Financial Accounting</li>
+          <li data-en="Financial Reporting" data-ar="التقارير المالية">Financial Reporting</li>
+          <li data-en="VAT" data-ar="ضريبة القيمة المضافة">VAT</li>
+          <li data-en="IFRS" data-ar="معايير IFRS">IFRS</li>
+          <li data-en="Cost Control" data-ar="مراقبة التكاليف">Cost Control</li>
+        </ul>
+      </div>
+
+      <!-- ERP -->
+      <div class="skill-group glass-card">
+        <div class="sg-icon"><i class="fa-solid fa-network-wired"></i></div>
+        <h3 class="sg-title" data-en="ERP Systems" data-ar="أنظمة ERP">ERP Systems</h3>
+        <ul class="sg-list">
+          <li data-en="Code7 ERP" data-ar="نظام Code7 ERP">Code7 ERP</li>
+          <li data-en="OxO ERP" data-ar="نظام OxO ERP">OxO ERP</li>
+          <li data-en="Advanced Excel" data-ar="إكسيل المتقدم">Advanced Excel</li>
+          <li data-en="Financial Analysis" data-ar="التحليل المالي">Financial Analysis</li>
+        </ul>
+      </div>
+
+      <!-- Programming -->
+      <div class="skill-group glass-card">
+        <div class="sg-icon"><i class="fa-solid fa-code"></i></div>
+        <h3 class="sg-title" data-en="Programming" data-ar="البرمجة">Programming</h3>
+        <ul class="sg-list">
+          <li><i class="devicon-java-plain colored"></i> <span data-en="Java (Learning)" data-ar="جافا (قيد التعلم)">Java (Learning)</span></li>
+          <li><i class="devicon-python-plain colored"></i> <span data-en="Python Fundamentals" data-ar="أساسيات بايثون">Python Fundamentals</span></li>
+          <li><i class="devicon-sqldeveloper-plain colored"></i> <span data-en="SQL" data-ar="قواعد بيانات SQL">SQL</span></li>
+          <li><i class="devicon-git-plain colored"></i> <span data-en="Git" data-ar="نظام Git">Git</span></li>
+        </ul>
+      </div>
+
+      <!-- OS -->
+      <div class="skill-group glass-card">
+        <div class="sg-icon"><i class="fa-solid fa-terminal"></i></div>
+        <h3 class="sg-title" data-en="Operating Systems" data-ar="أنظمة التشغيل">Operating Systems</h3>
+        <ul class="sg-list">
+          <li><i class="devicon-linux-plain colored"></i> <span data-en="Linux" data-ar="نظام لينكس">Linux</span></li>
+          <li><i class="devicon-windows8-original colored"></i> <span data-en="Windows" data-ar="نظام ويندوز">Windows</span></li>
+          <li><i class="devicon-bash-plain colored"></i> <span data-en="Bash" data-ar="برمجة Bash">Bash</span></li>
+        </ul>
+      </div>
+
+      <!-- Tools -->
+      <div class="skill-group glass-card">
+        <div class="sg-icon"><i class="fa-solid fa-screwdriver-wrench"></i></div>
+        <h3 class="sg-title" data-en="Tools" data-ar="الأدوات">Tools</h3>
+        <ul class="sg-list">
+          <li><i class="devicon-github-original colored"></i> <span data-en="GitHub" data-ar="منصة GitHub">GitHub</span></li>
+          <li><i class="devicon-vscode-plain colored"></i> <span data-en="VS Code" data-ar="محرر VS Code">VS Code</span></li>
+          <li><i class="fa-solid fa-robot"></i> <span data-en="AI Dev Tools" data-ar="أدوات الذكاء الاصطناعي">AI Dev Tools</span></li>
+        </ul>
+      </div>
+      
+    </div>
+  </div>
+</section>
+
+<!-- JOURNEY & LEARNING -->
+<section id="journey" class="section reveal">
+  <div class="container">
+    <h2 class="section-title centered" data-en="Career Journey &amp; Learning Path" data-ar="مسيرتي المهنية والتطويرية">Career Journey &amp; Learning Path</h2>
+    <div class="journey-grid">
+      
+      <!-- Stepper / Timeline -->
+      <div class="journey-timeline glass-card">
+        <h3 class="journey-subtitle-text" data-en="My Career Progression" data-ar="مسار التطور المهني">My Career Progression</h3>
+        <div class="stepper">
+          <div class="step active">
+            <div class="step-icon"><i class="fa-solid fa-calculator"></i></div>
+            <div class="step-content">
+              <h4 data-en="Accounting" data-ar="المحاسبة">Accounting</h4>
+              <p data-en="Core financial ledger setup, auditing support, and IFRS financial statements." data-ar="تأسيس الحسابات المالية، ودعم التدقيق، وإعداد القوائم المالية وفق IFRS.">Core financial ledger setup, auditing support, and IFRS financial statements.</p>
+            </div>
+          </div>
+          <div class="step active">
+            <div class="step-icon"><i class="fa-solid fa-cubes"></i></div>
+            <div class="step-content">
+              <h4 data-en="ERP Systems" data-ar="أنظمة ERP">ERP Systems</h4>
+              <p data-en="Implementation, customization, workflows, and database querying." data-ar="تطبيق الأنظمة، وتخصيصها، وإعداد العمليات والاستعلام من قواعد البيانات.">Implementation, customization, workflows, and database querying.</p>
+            </div>
+          </div>
+          <div class="step active">
+            <div class="step-icon"><i class="fa-solid fa-chart-line"></i></div>
+            <div class="step-content">
+              <h4 data-en="Business Analysis" data-ar="تحليل الأعمال">Business Analysis</h4>
+              <p data-en="Mapping requirements, detailing logic, and optimizing operations." data-ar="تحديد المتطلبات، وتفصيل المنطق التشغيلي، وتحسين سير العمل.">Mapping requirements, detailing logic, and optimizing operations.</p>
+            </div>
+          </div>
+          <div class="step learning">
+            <div class="step-icon"><i class="fa-solid fa-laptop-code"></i></div>
+            <div class="step-content">
+              <h4 data-en="Software Development" data-ar="تطوير البرمجيات">Software Development</h4>
+              <p data-en="Building web applications and scripting automations using Java &amp; Python." data-ar="بناء تطبيقات الويب وأتمتة المهام البرمجية باستخدام جافا وبايثون.">Building web applications and scripting automations using Java &amp; Python.</p>
+            </div>
+          </div>
+          <div class="step future">
+            <div class="step-icon"><i class="fa-solid fa-brain"></i></div>
+            <div class="step-content">
+              <h4 data-en="AI Financial Solutions" data-ar="الحلول المالية الذكية">AI Financial Solutions</h4>
+              <p data-en="Designing and supervising AI-assisted financial and ERP software." data-ar="تصميم والإشراف على البرمجيات المالية وحلول الـ ERP المدعومة بالذكاء الاصطناعي.">Designing and supervising AI-assisted financial and ERP software.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Currently Learning Card -->
+      <div class="learning-panel glass-card">
+        <h3 class="journey-subtitle-text" data-en="Currently Learning" data-ar="قيد التعلم حالياً">Currently Learning</h3>
+        
+        <div class="learning-cards">
+          <div class="learning-item-card">
+            <div class="lic-icon"><i class="devicon-java-plain colored"></i></div>
+            <div class="lic-info">
+              <h4 data-en="Java Programming" data-ar="برمجة جافا">Java Programming</h4>
+              <p class="lic-status" data-en="Object-Oriented Programming &amp; Systems Design" data-ar="البرمجة كائنية التوجه وتصميم الأنظمة">Object-Oriented Programming &amp; Systems Design</p>
+            </div>
+          </div>
+          
+          <div class="learning-item-card">
+            <div class="lic-icon"><i class="devicon-python-plain colored"></i></div>
+            <div class="lic-info">
+              <h4 data-en="Python Programming" data-ar="برمجة بايثون">Python Programming</h4>
+              <p class="lic-status" data-en="Data Analysis, Scripting, and Business Automations" data-ar="تحليل البيانات، البرمجة النصية، وأتمتة الأعمال">Data Analysis, Scripting, and Business Automations</p>
+            </div>
+          </div>
+
+          <div class="learning-item-card">
+            <div class="lic-icon"><i class="devicon-sqldeveloper-plain colored"></i></div>
+            <div class="lic-info">
+              <h4 data-en="SQL Databases" data-ar="قواعد بيانات SQL">SQL Databases</h4>
+              <p class="lic-status" data-en="Relational Databases, Queries, and Schema Planning" data-ar="قواعد البيانات العلاقة، الاستعلامات وتخطيط الجداول">Relational Databases, Queries, and Schema Planning</p>
+            </div>
+          </div>
+
+          <div class="learning-item-card">
+            <div class="lic-icon"><i class="devicon-linux-plain colored"></i></div>
+            <div class="lic-info">
+              <h4 data-en="Linux Administration" data-ar="إدارة أنظمة لينكس">Linux Administration</h4>
+              <p class="lic-status" data-en="Server Setup, Bash Scripting, and Operations Review" data-ar="إعداد الخوادم، برمجة Bash، ومراجعة العمليات">Server Setup, Bash Scripting, and Operations Review</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="section reveal">
+  <div class="container">
+    <h2 class="section-title centered" data-en="Featured Projects" data-ar="المشاريع المميزة">Featured Projects</h2>
+    <div class="projects-grid">
+
+      <div class="project-card glass-card">
+        <div class="project-tags">
+          <span class="p-tag finance-t" data-en="ERP &amp; Finance" data-ar="نظم المؤسسات والمالية">ERP &amp; Finance</span>
+          <span class="p-tag tech-t" data-en="AI-assisted" data-ar="مدعوم بالذكاء الاصطناعي">AI-assisted</span>
+        </div>
+        <h3 class="project-title" data-en="AI-Powered Accounting System" data-ar="نظام محاسبي مدعوم بالذكاء الاصطناعي">AI-Powered Accounting System</h3>
+        <p class="project-desc"
+          data-en="Designed a complete accounting and ERP solution for restaurants and food businesses. Responsible for business analysis, accounting workflows, financial logic, database planning, reporting structure, UI/UX design, and system architecture. The implementation is being developed using AI-assisted software development under my supervision."
+          data-ar="تصميم نظام محاسبي وحل ERP متكامل للمطاعم وأنشطة الأغذية. مسؤول عن تحليل الأعمال، وسير العمل المحاسبي، والمنطق المالي، وتخطيط قواعد البيانات، وهيكل التقارير، وتصميم واجهة وتجربة المستخدم، وهندسة النظام. يتم تطوير التنفيذ باستخدام البرمجة المدعومة بالذكاء الاصطناعي تحت إشرافي.">
+          Designed a complete accounting and ERP solution for restaurants and food businesses. Responsible for business analysis, accounting workflows, financial logic, database planning, reporting structure, UI/UX design, and system architecture. The implementation is being developed using AI-assisted software development under my supervision.
+        </p>
+        <div class="project-footer-roles">
+          <h4 data-en="My Roles:" data-ar="أدواري في المشروع:">My Roles:</h4>
+          <div class="tag-group">
+            <span class="skill-tag" data-en="Product Designer" data-ar="مصمم المنتج">Product Designer</span>
+            <span class="skill-tag" data-en="Accounting Expert" data-ar="خبير محاسبي">Accounting Expert</span>
+            <span class="skill-tag" data-en="Business Analyst" data-ar="محلل أعمال">Business Analyst</span>
+            <span class="skill-tag" data-en="Database Planning" data-ar="تخطيط قواعد البيانات">Database Planning</span>
+            <span class="skill-tag" data-en="UI/UX Design" data-ar="تصميم واجهات وتجربة المستخدم">UI/UX Design</span>
+            <span class="skill-tag" data-en="AI-assisted Development" data-ar="تطوير بالذكاء الاصطناعي">AI-assisted Development</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card glass-card">
+        <div class="project-tags">
+          <span class="p-tag security-t" data-en="Security" data-ar="أمان">Security</span>
+          <span class="p-tag tech-t" data-en="Concept &amp; AI" data-ar="النمذجة والذكاء الاصطناعي">Concept &amp; AI</span>
+        </div>
+        <h3 class="project-title" data-en="Wi-Fi Security Application" data-ar="تطبيق أمان شبكات الواي فاي">Wi-Fi Security Application</h3>
+        <p class="project-desc"
+          data-en="Designed a Wi-Fi security application concept for monitoring wireless networks, detecting connected devices, identifying security risks, and improving network protection. The implementation is being developed using AI-assisted software development."
+          data-ar="تصميم مفهوم تطبيق أمان شبكات Wi-Fi لمراقبة الشبكات اللاسلكية، وكشف الأجهزة المتصلة، وتحديد المخاطر الأمنية، وتحسين حماية الشبكة. يتم تطوير التنفيذ باستخدام البرمجة المدعومة بالذكاء الاصطناعي.">
+          Designed a Wi-Fi security application concept for monitoring wireless networks, detecting connected devices, identifying security risks, and improving network protection. The implementation is being developed using AI-assisted software development.
+        </p>
+        <div class="project-footer-roles">
+          <h4 data-en="My Roles:" data-ar="أدواري في المشروع:">My Roles:</h4>
+          <div class="tag-group">
+            <span class="skill-tag" data-en="Product Idea" data-ar="فكرة المنتج">Product Idea</span>
+            <span class="skill-tag" data-en="Security Workflow" data-ar="مسار العمل الأمني">Security Workflow</span>
+            <span class="skill-tag" data-en="UI Design" data-ar="تصميم واجهة المستخدم">UI Design</span>
+            <span class="skill-tag" data-en="Testing" data-ar="الاختبار والتحقق">Testing</span>
+            <span class="skill-tag" data-en="AI-assisted Development" data-ar="تطوير بالذكاء الاصطناعي">AI-assisted Development</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience" class="section alt reveal">
+  <div class="container">
+    <h2 class="section-title centered" data-en="Professional Experience" data-ar="الخبرة المهنية">Professional Experience</h2>
+    <div class="timeline">
+
+      <!-- Job 1 -->
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-header">
+          <h3 class="job-title" data-en="Senior Accountant" data-ar="محاسب أول">Senior Accountant</h3>
+          <h4 class="company-name" data-en="Baqqat Al-Ghizaa Fast Food Co." data-ar="شركة باقة الغذاء للوجبات السريعة">Baqqat Al-Ghitha Fast Food Co.</h4>
+          <span class="job-date" data-en="2023 – Present" data-ar="٢٠٢٣ – حتى الآن">2023 – Present</span>
+        </div>
+        <div class="timeline-body">
+          <ul>
+            <li data-en="Oversee the complete accounting cycle, preparation of monthly trial balances, and analytical financial statements."
+                data-ar="الإشراف الكامل على الدورة المحاسبية، وإعداد موازين المراجعة الشهرية والقوائم المالية التحليلية للشركة."></li>
+            <li data-en="Prepare VAT compliance reports, submit tax declarations to authorities, and conduct branch-by-branch cost and profitability analysis."
+                data-ar="إعداد تقارير القيمة المضافة وتقديم الإقرارات الضريبية للجهات المعنية، وإجراء تحليلات الربحية والتكاليف لكل فرع."></li>
+            <li data-en="Manage corporate payroll, end-of-service benefits calculation, and strengthen internal control structures."
+                data-ar="إدارة رواتب الموظفين وحساب مخصصات نهاية الخدمة والمستحقات، وتطوير هياكل الرقابة والتدقيق الداخلي."></li>
+            <li data-en="Reconciled daily sales, credit card transactions, and cash receipts from all branches against bank statements, resolving daily branch revenue variances."
+                data-ar="مطابقة المبيعات اليومية، والتحصيلات النقدية، وحركات بطاقات الشبكة لجميع الفروع مقابل الكشوفات البنكية، ومعالجة فروقات الصندوق اليومية."></li>
+          </ul>
+          <div class="timeline-tags">
+            <span class="t-tag" data-en="Financial Control" data-ar="الرقابة المالية">Financial Control</span>
+            <span class="t-tag" data-en="VAT / Tax" data-ar="الضرائب">VAT / Tax</span>
+            <span class="t-tag" data-en="Revenue Control" data-ar="رقابة الإيرادات">Revenue Control</span>
+            <span class="t-tag" data-en="Audit Prep" data-ar="التدقيق">Audit Prep</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Job 2 -->
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-header">
+          <h3 class="job-title" data-en="General Accountant" data-ar="محاسب عام">General Accountant</h3>
+          <h4 class="company-name" data-en="UTE Logistics" data-ar="شركة UTE للنقل والخدمات اللوجستية">UTE Logistics</h4>
+          <span class="job-date" data-en="2020 – 2023" data-ar="٢٠٢٠ – ٢٠٢٣">2020 – 2023</span>
+        </div>
+        <div class="timeline-body">
+          <ul>
+            <li data-en="Managed the end-to-end month-end and year-end financial closing processes, preparing accurate trial balances and balance sheets in compliance with IFRS."
+                data-ar="إدارة دورة الإغلاق المالي الشهري والسنوي بالكامل، وإعداد موازين المراجعة والقوائم المالية بدقة وفقاً للمعايير الدولية لإعداد التقارير المالية (IFRS)."></li>
+            <li data-en="Performed complex bank, vendor, and customer reconciliations, optimizing cash flow tracking and maintaining daily treasury liquidity controls."
+                data-ar="إجراء مطابقات بنكية معقدة ومطابقات حسابات الموردين والعملاء، وتحسين تتبع التدفقات النقدية والرقابة اليومية على سيولة الخزينة."></li>
+            <li data-en="Administered the fixed assets register, calculated monthly depreciation schedules, and adjusted accruals and prepaid expense journals."
+                data-ar="إدارة سجل الأصول الثابتة للشركة، واحتساب إهلاك الأصول الشهري، وتسجيل قيود التسويات المحاسبية للمستحقات والمقدمات."></li>
+            <li data-en="Coordinated with internal and external auditors by compiling complete audit workpapers, schedules, and documentation, ensuring timely annual sign-offs."
+                data-ar="التنسيق مع المراجعين الداخليين والخارجيين وتجهيز ملفات العمل والجداول التحليلية لضمان إتمام أعمال التدقيق السنوي دون ملاحظات جوهرية."></li>
+            <li data-en="Prepared daily and monthly journal entries, audited account balances, and performed sub-ledger to general ledger reconciliations to ensure balance sheet integrity."
+                data-ar="إعداد قيود اليومية وتسجيل العمليات المالية اليومية والشهرية، ومطابقة الدفاتر الفرعية بالدفتر الأستاذ العام لضمان سلامة الأرصدة والقوائم المالية."></li>
+          </ul>
+          <div class="timeline-tags">
+            <span class="t-tag" data-en="General Ledger" data-ar="الدفتر العام">General Ledger</span>
+            <span class="t-tag" data-en="Cash Flow" data-ar="التدفقات النقدية">Cash Flow</span>
+            <span class="t-tag" data-en="Reconciliations" data-ar="التسويات والمطابقات">Reconciliations</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Job 3 -->
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-header">
+          <h3 class="job-title" data-en="Accounts Receivable Accountant" data-ar="محاسب عملاء">Accounts Receivable Accountant</h3>
+          <h4 class="company-name" data-en="Kenzi Trading" data-ar="شركة كنزي للتجارة">Kenzi Trading</h4>
+          <span class="job-date" data-en="2014 – 2017" data-ar="٢٠١٤ – ٢٠١٧">2014 – 2017</span>
+        </div>
+        <div class="timeline-body">
+          <ul>
+            <li data-en="Managed customer credit accounts, evaluated creditworthiness for new accounts, and established corporate credit limits to mitigate credit risk."
+                data-ar="إدارة الحسابات الائتمانية للعملاء، وتقييم الجدارة الائتمانية للعملاء الجدد، وتحديد الحدود الائتمانية للحد من المخاطر المالية."></li>
+            <li data-en="Monitored accounts receivable ledgers, prepared monthly aging reports, and presented collection performance KPIs to senior management."
+                data-ar="متابعة دفاتر حسابات العملاء (A/R)، وإعادة تقارير أعمار الديون الشهرية، وتقديم مؤشرات أداء التحصيل (KPIs) للإدارة العليا."></li>
+            <li data-en="Developed billing and automated invoice tracking workflows that accelerated invoice delivery and improved collection cycles."
+                data-ar="تطوير أنظمة الفوترة وتتبع الفواتير الإلكترونية لضمان سرعة تسليم الفواتير للعملاء وتحسين دورة التحصيل النقدي."></li>
+            <li data-en="Spearheaded debt collection strategies for delinquent accounts, successfully reducing Days Sales Outstanding (DSO) by 15%."
+                data-ar="قيادة استراتيجيات تحصيل الديون المتأخرة والمتابعة المستمرة للحسابات المتعثرة، مما ساهم في خفض فترة التحصيل (DSO) بنسبة 15%."></li>
+            <li data-en="Conducted periodic customer account reconciliations, resolved invoicing discrepancies, and cleared unapplied cash receipts."
+                data-ar="إجراء مطابقات دورية لحسابات العملاء وتسوية الفروقات النقدية وحل النزاعات المتعلقة بالفوترة وتخصيص الدفعات غير المعرفة."></li>
+          </ul>
+          <div class="timeline-tags">
+            <span class="t-tag" data-en="Receivables" data-ar="حسابات العملاء">Receivables</span>
+            <span class="t-tag" data-en="Credit Control" data-ar="مراقبة الائتمان">Credit Control</span>
+            <span class="t-tag" data-en="Process Optimization" data-ar="تحسين العمليات">Process Optimization</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Job 4 -->
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-header">
+          <h3 class="job-title" data-en="Treasury Accountant" data-ar="محاسب خزينة">Treasury Accountant</h3>
+          <h4 class="company-name" data-en="Al-Rawi Exchange" data-ar="شركة الراوي للصرافة والتحويلات">Al-Rawi Exchange</h4>
+          <span class="job-date" data-en="2009 – 2013" data-ar="٢٠٩ – ٢٠١٣">2009 – 2013</span>
+        </div>
+        <div class="timeline-body">
+          <ul>
+            <li data-en="Controlled daily cash operations and verified physical vault counts to ensure compliance with internal controls and treasury regulations."
+                data-ar="الرقابة اليومية على عمليات النقدية وجرد الخزائن الرئيسية والفرعية لضمان الامتثال لضوابط الرقابة الداخلية ولوائح الخزينة."></li>
+            <li data-en="Prepared daily currency position sheets, managed foreign exchange transaction logs, and monitored exchange rate exposure."
+                data-ar="إعداد كشوف مراكز العملات اليومية، ومتابعة سجلات صفقات الصرف الأجنبي (Forex)، ومراقبة انحرافات أسعار الصرف."></li>
+            <li data-en="Executed bank deposits, wire transfers, and international remittance reconciliations, resolving clearing issues with banks."
+                data-ar="تنفيذ الإيداعات البنكية، والتحويلات البرقية، ومطابقات الحوالات الدولية الصادرة والواردة وحل معلقات التسوية مع البنوك."></li>
+            <li data-en="Drafted daily, weekly, and monthly cash flow reports, detailing liquidity positions and bank balances for executive board reviews."
+                data-ar="إعداد التقارير اليومية والأسبوعية والشهرية للتدفقات النقدية، لتفصيل موقف السيولة وأرصدة البنوك وعرضها على مجلس الإدارة."></li>
+            <li data-en="Assisted in internal audit processes for treasury operations, compiling ledger documentation and cash logs to ensure compliance."
+                data-ar="المشاركة في أعمال التدقيق الداخلي على معاملات الخزينة، وتجهيز السجلات المحاسبية والوثائق المؤيدة لإثبات الامتثال المالي."></li>
+          </ul>
+          <div class="timeline-tags">
+            <span class="t-tag" data-en="Treasury Control" data-ar="رقابة الخزينة">Treasury Control</span>
+            <span class="t-tag" data-en="Cash Management" data-ar="إدارة النقدية">Cash Management</span>
+            <span class="t-tag" data-en="Currency Exchange" data-ar="أسعار الصرف">Currency Exchange</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- JOB 5 - Ahmed Mohamed Suleiman Office -->
+<section id="experience-early" class="section alt reveal">
+  <div class="container">
+    <div class="timeline">
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-header">
+          <h3 class="job-title" data-en="Junior Accountant" data-ar="محاسب">محاسب</h3>
+          <h4 class="company-name" data-en="Ahmed Mohamed Suleiman Accounting Office" data-ar="مكتب أحمد محمد سليمان للمحاسبة">مكتب أحمد محمد سليمان للمحاسبة</h4>
+          <span class="job-date" data-en="2007 – 2009" data-ar="٢٠٠٧ – ٢٠٠٩">٢٠٠٧ – ٢٠٠٩</span>
+        </div>
+        <div class="timeline-body">
+          <ul>
+            <li data-en="Maintained complete accounting records, managed financial information, and prepared finalized accounts for client companies."
+                data-ar="مسك السجلات المحاسبية والمعلومات الإدارية وإعداد الحسابات الختامية للشركات العميلة."></li>
+            <li data-en="Accurately documented all financial transactions and verified the validity of financial data against applicable accounting standards."
+                data-ar="توثيق جميع العمليات المالية بدقة، والتحقق من صحة البيانات المالية وتوافقها مع المعايير المحاسبية المعتمدة."></li>
+            <li data-en="Computed tax liabilities and submitted mandatory tax declarations on behalf of client companies in compliance with local regulations."
+                data-ar="حساب الضرائب المستحقة وتقديم الإقرارات الضريبية اللازمة نيابةً عن العملاء وفقاً للأنظمة المحلية."></li>
+          </ul>
+          <div class="timeline-tags">
+            <span class="t-tag" data-en="Bookkeeping" data-ar="مسك الدفاتر">مسك الدفاتر</span>
+            <span class="t-tag" data-en="Tax Filings" data-ar="الإقرارات الضريبية">الإقرارات الضريبية</span>
+            <span class="t-tag" data-en="Financial Statements" data-ar="القوائم المالية">القوائم المالية</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="section reveal">
+  <div class="container">
+    <h2 class="section-title centered" data-en="Professional Expertise" data-ar="الخبرات المهنية">Professional Expertise</h2>
+    <div class="services-grid">
+      
+      <!-- Financial Systems -->
+      <div class="service-card glass-card">
+        <div class="s-icon">⚙️</div>
+        <h3 data-en="Financial Systems" data-ar="الأنظمة المالية">Financial Systems</h3>
+        <ul class="card-list">
+          <li data-en="Business Analysis" data-ar="تحليل الأعمال">Business Analysis</li>
+          <li data-en="Requirements Analysis" data-ar="تحليل المتطلبات">Requirements Analysis</li>
+          <li data-en="Workflow Design" data-ar="تصميم سير العمل">Workflow Design</li>
+          <li data-en="Process Improvement" data-ar="تحسين العمليات">Process Improvement</li>
+        </ul>
+      </div>
+
+      <!-- Financial Reporting -->
+      <div class="service-card glass-card">
+        <div class="s-icon">📈</div>
+        <h3 data-en="Financial Reporting" data-ar="التقارير المالية">Financial Reporting</h3>
+        <ul class="card-list">
+          <li data-en="Financial Statements &amp; Budgeting" data-ar="القوائم المالية وإعداد الموازنات">Financial Statements &amp; Budgeting</li>
+          <li data-en="VAT Compliance &amp; Auditing" data-ar="الامتثال للقيمة المضافة والتدقيق">VAT Compliance &amp; Auditing</li>
+          <li data-en="IFRS Standards Integration" data-ar="تكامل معايير التقارير المالية IFRS">IFRS Standards Integration</li>
+          <li data-en="Internal Controls Setup" data-ar="تأسيس الرقابة الداخلية">Internal Controls Setup</li>
+          <li data-en="KPIs &amp; Cash Flow Management" data-ar="إدارة مؤشرات الأداء والتدفقات النقدية">KPIs &amp; Cash Flow Management</li>
+        </ul>
+      </div>
+
+      <!-- ERP Systems -->
+      <div class="service-card glass-card">
+        <div class="s-icon">💻</div>
+        <h3 data-en="ERP Systems" data-ar="أنظمة ERP">ERP Systems</h3>
+        <ul class="card-list">
+          <li data-en="Code7 ERP Platform" data-ar="منصة Code7 ERP">Code7 ERP Platform</li>
+          <li data-en="OxO ERP Platform" data-ar="منصة OxO ERP">OxO ERP Platform</li>
+          <li data-en="System Configuration &amp; Deployment" data-ar="إعداد وتخصيص وتثبيت النظام">System Configuration &amp; Deployment</li>
+          <li data-en="Data Migration &amp; Mapping" data-ar="ترحيل وتخطيط هيكل البيانات">Data Migration &amp; Mapping</li>
+        </ul>
+      </div>
+
+      <!-- Software & AI -->
+      <div class="service-card glass-card">
+        <div class="s-icon">⚡</div>
+        <h3 data-en="Software &amp; AI" data-ar="البرمجيات والذكاء الاصطناعي">Software &amp; AI</h3>
+        <ul class="card-list">
+          <li data-en="Java &amp; Python Coding" data-ar="برمجة جافا وبايثون">Java &amp; Python Coding</li>
+          <li data-en="SQL Databases &amp; Linux Scripting" data-ar="قواعد بيانات SQL وبرمجة لينكس">SQL Databases &amp; Linux Scripting</li>
+          <li data-en="AI-assisted System Architecture" data-ar="هندسة الأنظمة بالذكاء الاصطناعي">AI-assisted System Architecture</li>
+          <li data-en="Database &amp; UI Product Planning" data-ar="تخطيط قواعد البيانات والواجهات للمنتج">Database &amp; UI Product Planning</li>
+          <li data-en="AI Development Tools Integration" data-ar="تكامل أدوات تطوير الذكاء الاصطناعي">AI Development Tools Integration</li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- OBJECTIVE -->
+<section class="section alt reveal">
+  <div class="container objective-container">
+    <div class="quote-mark">“</div>
+    <h2 class="section-title centered" data-en="Career Objective" data-ar="الهدف المهني">الهدف المهني</h2>
+    <p class="objective-text"
+       data-en="To apply my comprehensive accounting expertise within a dynamic and forward-thinking organization, contributing to the integrity of financial reporting, full regulatory compliance, and the continuous improvement of accounting systems and controls."
+       data-ar="توظيف خبرتي المحاسبية الشاملة في بيئة عمل متطورة، والمساهمة في ضمان سلامة التقارير المالية، والامتثال الكامل للمتطلبات التنظيمية، والتحسين المستمر للأنظمة والضوابط المحاسبية.">
+      To apply my comprehensive accounting expertise within a dynamic and forward-thinking organization, contributing to the integrity of financial reporting, full regulatory compliance, and the continuous improvement of accounting systems and controls.
+    </p>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section reveal">
+  <div class="container">
+    <h2 class="section-title centered" data-en="Contact Ahmed" data-ar="تواصل معي">Contact Ahmed</h2>
+    
+    <div class="contact-wrapper">
+      <div class="contact-details-grid">
+        <!-- Email 1 -->
+        <div class="contact-detail-card glass-card">
+          <div class="cdc-icon"><i class="fa-solid fa-envelope"></i></div>
+          <div class="cdc-info">
+            <h4 data-en="Email" data-ar="البريد الإلكتروني">Email</h4>
+            <a href="mailto:growmode01@gmail.com" dir="ltr">growmode01@gmail.com</a>
+          </div>
+        </div>
+
+        <!-- Email 2 -->
+        <div class="contact-detail-card glass-card">
+          <div class="cdc-icon"><i class="fa-solid fa-envelope"></i></div>
+          <div class="cdc-info">
+            <h4 data-en="Email" data-ar="البريد الإلكتروني">Email</h4>
+            <a href="mailto:ahmedxsakr3@gmail.com" dir="ltr">ahmedxsakr3@gmail.com</a>
+          </div>
+        </div>
+
+        <!-- WhatsApp -->
+        <div class="contact-detail-card glass-card">
+          <div class="cdc-icon"><i class="fa-brands fa-whatsapp"></i></div>
+          <div class="cdc-info">
+            <h4 data-en="WhatsApp" data-ar="واتساب">WhatsApp</h4>
+            <a href="https://wa.me/201208686703" target="_blank" dir="ltr">+20 120 868 6703</a>
+          </div>
+        </div>
+
+        <!-- Saudi Phone -->
+        <div class="contact-detail-card glass-card">
+          <div class="cdc-icon"><i class="fa-solid fa-phone"></i></div>
+          <div class="cdc-info">
+            <h4 data-en="Saudi Phone" data-ar="الجوال السعودي">Saudi Phone</h4>
+            <a href="tel:+966560776903" dir="ltr">+966 56 077 6903</a>
+          </div>
+        </div>
+
+        <!-- Egypt Address -->
+        <div class="contact-detail-card glass-card">
+          <div class="cdc-icon"><i class="fa-solid fa-location-dot"></i></div>
+          <div class="cdc-info">
+            <h4 data-en="Egypt Address" data-ar="عنوان مصر">Egypt Address</h4>
+            <p data-en="Compound Al Ferdous, Hadayek October, Giza, Egypt" data-ar="كمبوند الفردوس، حدائق أكتوبر، الجيزة، مصر">Compound Al Ferdous, Hadayek October, Giza, Egypt</p>
+          </div>
+        </div>
+
+        <!-- Saudi Address -->
+        <div class="contact-detail-card glass-card">
+          <div class="cdc-icon"><i class="fa-solid fa-location-dot"></i></div>
+          <div class="cdc-info">
+            <h4 data-en="Saudi Arabia Address" data-ar="عنوان السعودية">Saudi Arabia Address</h4>
+            <p data-en="Al Sanabel District, Jeddah, Makkah Province, Saudi Arabia" data-ar="حي السنابل، جدة، منطقة مكة المكرمة، المملكة العربية السعودية">Al Sanabel District, Jeddah, Makkah Province, Saudi Arabia</p>
+          </div>
+        </div>
+      </div>
+
+      <form class="contact-form glass-card" id="contactForm">
+        <div class="form-group">
+          <input type="text" id="formName" data-en="Your Name" data-ar="الاسم الكريم" placeholder="Your Name" required>
+        </div>
+        <div class="form-group">
+          <input type="email" id="formEmail" data-en="Your Email" data-ar="البريد الإلكتروني" placeholder="Your Email" required>
+        </div>
+        <div class="form-group">
+          <textarea id="formMessage" data-en="Your Message" data-ar="نص الرسالة" placeholder="Your Message" rows="5" required></textarea>
+        </div>
+        <button type="submit" class="btn wide" id="formSubmitBtn" data-en="Send Message" data-ar="إرسال الرسالة">Send Message</button>
+      </form>
+    </div>
+
+    <div class="social-links-container">
+      <div class="social-grid">
+        <a href="https://www.linkedin.com/in/growmode01" target="_blank" class="social-link" aria-label="LinkedIn">
+          <i class="fa-brands fa-linkedin"></i> <span class="social-text">LinkedIn</span>
+        </a>
+        <a href="https://github.com/growmode01" target="_blank" class="social-link" aria-label="GitHub">
+          <i class="fa-brands fa-github"></i> <span class="social-text">GitHub</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TOAST MESSAGE CONTAINER -->
+<div id="toastContainer" class="toast-container"></div>
+
+<footer>
+  <div class="container footer-content">
+    <p class="copyright" data-en="&copy; 2026 Ahmed Sakr &bull; Senior Accountant &amp; ERP Systems Specialist" data-ar="&copy; ٢٠٢٦ أحمد صقر &bull; محاسب أول وأخصائي أنظمة ERP">&copy; 2026 Ahmed Sakr &bull; Senior Accountant &amp; ERP Systems Specialist</p>
+    <a href="#top" class="back-to-top" data-en="Back to Top &uarr;" data-ar="العودة للأعلى &uarr;">Back to Top &uarr;</a>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
